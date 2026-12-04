@@ -10,7 +10,8 @@ ref=rng.standard_normal((n,NREF)); m=ref.mean(1); sd=ref.std(1,ddof=1)
 p=1-norm.cdf(m+3*sd)
 arl_2of2=np.mean((1+p)/p**2)
 arl_theory=(1+0.00134990)/0.00134990**2
-print("2-of-2 at 3 SD: ARL0 known-parameter %.3g days; with 20-day reference estimate %.3g days (median-reference %.3g)"%(arl_theory,arl_2of2,(1+np.median(p))/np.median(p)**2))
+arl_med=(1+np.median(p))/np.median(p)**2   # median over reference draws; the mean is dominated by extreme draws
+print("2-of-2 at 3 SD: ARL0 known-parameter %.3g days; with 20-day reference estimate %.3g days (median-reference %.3g)"%(arl_theory,arl_2of2,arl_med))
 # 2) simulation for 1-of-1, CUSUM(k=.5), EWMA(lam=.2): path-based, grids of thresholds, target ARL0
 T=8000; reps=4000
 def paths():
@@ -43,4 +44,5 @@ for name,tab in res.items():
         best=min(tab,key=lambda r:abs(r[1]-tg))
         out[f"{name}@{tg}"]={"param":round(best[0],2),"arl":round(best[1],1),"censored_frac":round(best[2],4)}
 print(json.dumps(out,indent=1))
-json.dump({"arl_2of2_est":arl_2of2,"arl_2of2_known":arl_theory,"calib":out},open("calibration.json","w"),indent=1)
+with open("results/arl_simulation.json","w",newline="\n") as f:
+    json.dump({"arl_2of2_est_mean":float(arl_2of2),"arl_2of2_est_median_reference":float(arl_med),"arl_2of2_known":arl_theory,"calib":out},f,indent=1)

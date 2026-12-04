@@ -66,9 +66,12 @@ The script exits with status 0 and prints `RESULT: REPRODUCED` only if every val
 ```bash
 export DRIFT_DATA_DIR=/path/to/exports
 cd analysis_revision
-python detect2.py       # common false-alarm calibration; Fixed, CUSUM, EWMA; Tables 4 and 5
-python s7a_acc2.py      # S7a at 200 records/day and the true-label accuracy monitor; Table 6
-python arl.py           # in-control run length of the fixed rule under a normal null
+python table4_shift.py  # standardized shifts after day 75; Table 4
+python detect2.py       # common false-alarm calibration; Fixed, CUSUM, EWMA; Table 5
+python s7a_acc2.py      # S7a (both sample sizes) and the full-sample accuracy monitor; Table 6
+python acc200.py        # accuracy monitor at 200 records/day; Table 6
+python arl.py           # in-control run length under a normal null (simulation)
+python control_limits.py  # the stationary control under normal-null limits (run after arl.py)
 ```
 
 ## Requirements
@@ -76,7 +79,7 @@ python arl.py           # in-control run length of the fixed rule under a normal
 - Python 3.9 or later. The corpus generator, reproduction script, replicate generator and loader use only the standard library.
 - `numpy`, `pandas`, `scipy` for `analysis_revision/` and `python/check_threshold_normality.py`; `matplotlib` for `python/make_figures.py`.
 - For the Snowflake steps: a Snowflake account with Cortex AI functions (`AI_CLASSIFY`, `EMBED_TEXT_768` with `snowflake-arctic-embed-m`), `snowflake-connector-python`, and an isolated X-Small warehouse. Credentials come from the environment, never from files in this repository.
-- Tested for the dataset reproduction on Linux x86-64 with Python 3.13 (one CPU core). Pinned package versions for the analysis scripts are in `requirements.txt`.
+- Tested for the dataset reproduction on Linux x86-64 with Python 3.13 (one CPU core). The analysis scripts were verified on Windows 10 with Python 3.13 and the package versions pinned in `requirements.txt`.
 
 Cost and credit details are in section 2 below.
 

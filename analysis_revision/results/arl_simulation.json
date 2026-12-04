@@ -1,0 +1,37 @@
+{
+ "arl_2of2_est_mean": 53206320535.5126,
+ "arl_2of2_est_median_reference": 396815.3343190444,
+ "arl_2of2_known": 549518.9380620506,
+ "calib": {
+  "one_of_one@370": {
+   "param": 2.5,
+   "arl": 391.7,
+   "censored_frac": 0.0058
+  },
+  "one_of_one@500": {
+   "param": 2.6,
+   "arl": 539.5,
+   "censored_frac": 0.0135
+  },
+  "cusum_k0.5@370": {
+   "param": 2.9,
+   "arl": 351.8,
+   "censored_frac": 0.0088
+  },
+  "cusum_k0.5@500": {
+   "param": 3.2,
+   "arl": 510.3,
+   "censored_frac": 0.0145
+  },
+  "ewma_l0.2@370": {
+   "param": 1.95,
+   "arl": 373.9,
+   "censored_frac": 0.0118
+  },
+  "ewma_l0.2@500": {
+   "param": 2.1,
+   "arl": 511.7,
+   "censored_frac": 0.0192
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "offset": {
+  "S1": 0.1463,
+  "S3": 0.198,
+  "S4": 0.3703,
+  "S5": 0.3698,
+  "S6": -0.1542
+ },
+ "expected_alarms": 6.05,
+ "rules": {
+  "one_of_one": {
+   "param": 2.6,
+   "alarms": 30,
+   "series": 55
+  },
+  "cusum_k0.5": {
+   "param": 3.2,
+   "alarms": 35,
+   "series": 55
+  },
+  "ewma_l0.2": {
+   "param": 2.1,
+   "alarms": 37,
+   "series": 55
+  }
+ }
+}
