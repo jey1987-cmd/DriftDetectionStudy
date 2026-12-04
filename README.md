@@ -72,6 +72,8 @@ python s7a_acc2.py      # S7a (both sample sizes) and the full-sample accuracy m
 python acc200.py        # accuracy monitor at 200 records/day; Table 6
 python arl.py           # in-control run length under a normal null (simulation)
 python control_limits.py  # the stationary control under normal-null limits (run after arl.py)
+python flags.py .. --out "$DRIFT_DATA_DIR/flags_D.csv"  # rephrased records in arm D (no Snowflake)
+python armD_accuracy_three_ways.py  # arm D accuracy decomposition; Figure 5 data
 ```
 
 ## Requirements

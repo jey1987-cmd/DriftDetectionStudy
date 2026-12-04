@@ -7,6 +7,7 @@ Analysis code added during the revision of the manuscript. All scripts read expo
 | `--2.csv` | daily signal statistics for every arm and replicate: `arm, signal, day_index, statistic` | the signal views in `sql/drift_signals.sql` |
 | `--1.csv` | stored classifier predictions for arms BASE and D: `arm, day_index, record_id, true_label, predicted_label_norm, correct` | the `predictions` table |
 | `step3/predictions_B_C.csv` | the same columns for arms B and C | `exports_B_C.sql` |
+| `flags_D.csv` | which arm D records were rephrased: `record_id, day_index, true_label, rephrased, adjacent_class` | `flags.py` (no Snowflake needed) |
 
 | Script | Output (in `results/`) | Manuscript |
 |---|---|---|
@@ -17,6 +18,14 @@ Analysis code added during the revision of the manuscript. All scripts read expo
 | `arl.py` | `arl_simulation.json` | simulated in-control run lengths under a normal null |
 | `control_limits.py` (after `arl.py`) | `control_limits.json` | offset of the stationary control, and its alarms under normal-null limits |
 
-`results/armD_accuracy_three_ways.csv` holds the daily accuracy over all records, over the four affected classes and over rephrased records only (Figure 5). Stored results are included so the numbers can be compared without Snowflake access; re-running the scripts needs the exports.
+| `flags.py` | `flags_D.csv` (written where `--out` points) | rephrased share of arm D |
+| `armD_accuracy_three_ways.py` (after `flags.py`) | `armD_accuracy_three_ways.csv` | Figure 5 data: daily accuracy over all records, the four affected classes and rephrased records only |
+
+```bash
+python flags.py .. --out "$DRIFT_DATA_DIR/flags_D.csv"
+python armD_accuracy_three_ways.py
+```
+
+Stored results are included so the numbers can be compared without Snowflake access. Re-running the scripts needs the exports, except for `flags.py` and `arl.py`.
 
 The scripts were run on the exported results with Python 3.13 on Windows 10 and the package versions pinned in `../requirements.txt`. `s7a_acc2.py` takes several minutes; the others take under a minute each.
