@@ -1,0 +1,81 @@
+arm,signal,rule,param,n,detected,median_lag,range
+D,S1,"paper: 3 SD, 2 consecutive days",,11,0,,
+D,S1,one-day Shewhart (L),4.05,11,3,34.0,24-50
+D,S1,CUSUM k=0.5 (h),12.7,11,0,,
+D,S1,EWMA lam=0.2 (L),4.65,11,1,27.0,27-27
+D,S3,"paper: 3 SD, 2 consecutive days",,11,0,,
+D,S3,one-day Shewhart (L),4.05,11,3,25.0,1-34
+D,S3,CUSUM k=0.5 (h),12.7,11,0,,
+D,S3,EWMA lam=0.2 (L),4.65,11,1,6.0,6-6
+D,S4,"paper: 3 SD, 2 consecutive days",,11,1,32.0,32-32
+D,S4,one-day Shewhart (L),4.05,11,3,31.0,6-36
+D,S4,CUSUM k=0.5 (h),12.7,11,2,24.0,24-24
+D,S4,EWMA lam=0.2 (L),4.65,11,2,30.0,27-33
+D,S5,"paper: 3 SD, 2 consecutive days",,11,1,32.0,32-32
+D,S5,one-day Shewhart (L),4.05,11,0,,
+D,S5,CUSUM k=0.5 (h),12.7,11,2,24.5,24-25
+D,S5,EWMA lam=0.2 (L),4.65,11,1,27.0,27-27
+D,S6,"paper: 3 SD, 2 consecutive days",,11,1,50.0,50-50
+D,S6,one-day Shewhart (L),4.05,11,0,,
+D,S6,CUSUM k=0.5 (h),12.7,11,0,,
+D,S6,EWMA lam=0.2 (L),4.65,11,1,50.0,50-50
+C,S1,"paper: 3 SD, 2 consecutive days",,11,3,10.0,3-10
+C,S1,one-day Shewhart (L),4.05,11,9,14.0,0-46
+C,S1,CUSUM k=0.5 (h),12.7,11,9,18.0,6-40
+C,S1,EWMA lam=0.2 (L),4.65,11,7,10.0,3-40
+C,S3,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+C,S3,one-day Shewhart (L),4.05,11,11,0.0,0-0
+C,S3,CUSUM k=0.5 (h),12.7,11,11,0.0,0-1
+C,S3,EWMA lam=0.2 (L),4.65,11,11,0.0,0-0
+C,S4,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-9
+C,S4,one-day Shewhart (L),4.05,11,11,0.0,0-6
+C,S4,CUSUM k=0.5 (h),12.7,11,11,3.0,1-6
+C,S4,EWMA lam=0.2 (L),4.65,11,11,1.0,0-6
+C,S5,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-9
+C,S5,one-day Shewhart (L),4.05,11,11,1.0,0-6
+C,S5,CUSUM k=0.5 (h),12.7,11,11,4.0,1-6
+C,S5,EWMA lam=0.2 (L),4.65,11,11,2.0,1-6
+C,S6,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+C,S6,one-day Shewhart (L),4.05,11,11,0.0,0-0
+C,S6,CUSUM k=0.5 (h),12.7,11,11,1.0,1-2
+C,S6,EWMA lam=0.2 (L),4.65,11,11,0.0,0-1
+B,S1,"paper: 3 SD, 2 consecutive days",,11,1,28.0,28-28
+B,S1,one-day Shewhart (L),4.05,11,3,9.0,1-27
+B,S1,CUSUM k=0.5 (h),12.7,11,4,30.5,20-38
+B,S1,EWMA lam=0.2 (L),4.65,11,3,33.0,20-37
+B,S3,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+B,S3,one-day Shewhart (L),4.05,11,11,0.0,0-0
+B,S3,CUSUM k=0.5 (h),12.7,11,11,0.0,0-1
+B,S3,EWMA lam=0.2 (L),4.65,11,11,0.0,0-0
+B,S4,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+B,S4,one-day Shewhart (L),4.05,11,11,0.0,0-0
+B,S4,CUSUM k=0.5 (h),12.7,11,11,0.0,0-1
+B,S4,EWMA lam=0.2 (L),4.65,11,11,0.0,0-0
+B,S5,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+B,S5,one-day Shewhart (L),4.05,11,11,0.0,0-0
+B,S5,CUSUM k=0.5 (h),12.7,11,11,1.0,0-1
+B,S5,EWMA lam=0.2 (L),4.65,11,11,0.0,0-1
+B,S6,"paper: 3 SD, 2 consecutive days",,11,11,1.0,1-1
+B,S6,one-day Shewhart (L),4.05,11,11,0.0,0-0
+B,S6,CUSUM k=0.5 (h),12.7,11,11,1.0,0-1
+B,S6,EWMA lam=0.2 (L),4.65,11,11,0.0,0-0
+BASE,S1,"paper: 3 SD, 2 consecutive days",,11,0,,
+BASE,S1,one-day Shewhart (L),4.05,11,1,46.0,46-46
+BASE,S1,CUSUM k=0.5 (h),12.7,11,1,46.0,46-46
+BASE,S1,EWMA lam=0.2 (L),4.65,11,1,46.0,46-46
+BASE,S3,"paper: 3 SD, 2 consecutive days",,11,1,7.0,7-7
+BASE,S3,one-day Shewhart (L),4.05,11,1,40.0,40-40
+BASE,S3,CUSUM k=0.5 (h),12.7,11,0,,
+BASE,S3,EWMA lam=0.2 (L),4.65,11,2,28.5,6-51
+BASE,S4,"paper: 3 SD, 2 consecutive days",,11,0,,
+BASE,S4,one-day Shewhart (L),4.05,11,2,35.5,29-42
+BASE,S4,CUSUM k=0.5 (h),12.7,11,2,29.5,24-35
+BASE,S4,EWMA lam=0.2 (L),4.65,11,2,29.5,24-35
+BASE,S5,"paper: 3 SD, 2 consecutive days",,11,0,,
+BASE,S5,one-day Shewhart (L),4.05,11,1,29.0,29-29
+BASE,S5,CUSUM k=0.5 (h),12.7,11,2,33.0,24-42
+BASE,S5,EWMA lam=0.2 (L),4.65,11,0,,
+BASE,S6,"paper: 3 SD, 2 consecutive days",,11,0,,
+BASE,S6,one-day Shewhart (L),4.05,11,0,,
+BASE,S6,CUSUM k=0.5 (h),12.7,11,0,,
+BASE,S6,EWMA lam=0.2 (L),4.65,11,0,,

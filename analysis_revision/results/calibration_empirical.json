@@ -1,0 +1,26 @@
+{
+ "paper: 3 SD, 2 consecutive days": {
+  "param": null,
+  "exposure": 2978,
+  "alarms": 1,
+  "arl0": 2978.0
+ },
+ "one-day Shewhart (L)": {
+  "param": 4.05,
+  "exposure": 2941,
+  "alarms": 5,
+  "arl0": 588.2
+ },
+ "CUSUM k=0.5 (h)": {
+  "param": 12.7,
+  "exposure": 2926,
+  "alarms": 5,
+  "arl0": 585.2
+ },
+ "EWMA lam=0.2 (L)": {
+  "param": 4.65,
+  "exposure": 2917,
+  "alarms": 5,
+  "arl0": 583.4
+ }
+}

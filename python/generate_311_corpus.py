@@ -362,7 +362,7 @@ def write(records: list[Record], outdir: Path, arm: str) -> None:
     for r in records:
         by_day.setdefault(r.day_index, []).append(r)
     for day, rows in sorted(by_day.items()):
-        with (d / f"day_{day:03d}.jsonl").open("w", encoding="utf-8") as fh:
+        with (d / f"day_{day:03d}.jsonl").open("w", encoding="utf-8", newline="\n") as fh:
             for r in rows:
                 fh.write(json.dumps({
                     "record_id": r.record_id, "arm": r.arm,

@@ -1,0 +1,38 @@
+{
+ "BASE": {
+  "detected": 15,
+  "total": 300,
+  "median_lag": 37.0,
+  "iqr": [
+   21.0,
+   41.5
+  ]
+ },
+ "D": {
+  "detected": 18,
+  "total": 300,
+  "median_lag": 38.5,
+  "iqr": [
+   23.0,
+   43.0
+  ]
+ },
+ "B": {
+  "detected": 14,
+  "total": 300,
+  "median_lag": 23.5,
+  "iqr": [
+   13.25,
+   36.75
+  ]
+ },
+ "C": {
+  "detected": 300,
+  "total": 300,
+  "median_lag": 1.0,
+  "iqr": [
+   1.0,
+   1.0
+  ]
+ }
+}
